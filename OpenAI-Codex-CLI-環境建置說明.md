@@ -110,7 +110,7 @@ EOF
 codex -p azure_gpt5
 ```
 
-## 連接 Azure OpenAI Service 的技巧
+## 連接 Azure OpenAI Service 技巧
 
 目前的 Codex CLI 有兩個預先編譯好的 Linux 版本：
 
