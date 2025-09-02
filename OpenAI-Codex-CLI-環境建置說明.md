@@ -1,32 +1,6 @@
-## 初始化容器內專用工具
+## 安裝與設定
 
-1. 安裝 Codex CLI 必備工具
-
-   ```sh
-   sudo apt-get update && sudo apt-get install -y --no-install-recommends \
-     aggregate \
-     ca-certificates \
-     curl \
-     dnsutils \
-     fzf \
-     gh \
-     git \
-     gnupg2 \
-     iproute2 \
-     ipset \
-     iptables \
-     yq \
-     jq \
-     less \
-     man-db \
-     procps \
-     unzip \
-     ripgrep \
-     zsh \
-     zstd
-   ```
-
-2. 安裝 Codex CLI
+1. 安裝 Codex CLI
 
    ```sh
    npm i -g @openai/codex
@@ -36,7 +10,7 @@
 
    💡 目前最新版為 `0.27.0`
 
-3. 取得你的 OpenAI API Key
+2. 取得你的 OpenAI API Key
 
    ```sh
    codex login
@@ -44,13 +18,41 @@
 
    他會要求你登入 ChatGPT 或 OpenAI 帳號，只要登入成功就可以得到一把 API Key。
 
-4. 測試 `codex` 是否可以正常運作
+3. 測試 `codex` 是否可以正常運作
 
    ```sh
    codex 'hi'
    ```
 
-## 如何設定 Azure OpenAI 金鑰給 codex (Rust) 工具使用
+## 初始化容器內專用工具
+
+建議安裝以下 Codex CLI 可能會用到的系統工具：
+
+```sh
+sudo apt-get update && sudo apt-get install -y --no-install-recommends \
+  aggregate \
+  ca-certificates \
+  curl \
+  dnsutils \
+  fzf \
+  gh \
+  git \
+  gnupg2 \
+  iproute2 \
+  ipset \
+  iptables \
+  yq \
+  jq \
+  less \
+  man-db \
+  procps \
+  unzip \
+  ripgrep \
+  zsh \
+  zstd
+```
+
+## Azure OpenAI 設定方式
 
 > 💡 記得要先有 `AZURE_OPENAI_API_KEY` 環境變數，底下命令也要記得把 `YOUR-RESOURCE-NAME` 換成你的資源名稱。
 
@@ -108,7 +110,7 @@ EOF
 codex -p azure_gpt5
 ```
 
-## 順利連接 Azure OpenAI Service 的技巧
+## 連接 Azure OpenAI Service 的技巧
 
 目前的 Codex CLI 有兩個預先編譯好的 Linux 版本：
 
@@ -144,7 +146,7 @@ codex -p azure_gpt5
 
 這種安裝方法可以順利使用 Azure OpenAI Service 服務！
 
-## 從原始碼建置 codex (Rust) 工具
+## 從原始碼建置 codex 工具
 
 ```sh
 # 安裝必要的建置工具
@@ -177,12 +179,12 @@ cargo test
 cargo install --path cli
 ```
 
-## 使用 DotSlash 安裝 Codex CLI (Rust) 版本
+## 使用 DotSlash 安裝 Codex CLI 版本
 
 這種安裝方式必須先有 [DotSlash](https://dotslash-cli.com/) 才能執行程式：
 
 ```sh
-# 安裝 Codex CLI (Rust)
+# 安裝 Codex CLI
 curl -sSL "https://github.com/openai/codex/releases/download/$(curl -s "https://api.github.com/repos/openai/codex/releases/latest" | jq -r .tag_name)/codex" -o ~/.local/bin/codex \
   && chmod +x ~/.local/bin/codex
 ```
@@ -190,8 +192,6 @@ curl -sSL "https://github.com/openai/codex/releases/download/$(curl -s "https://
 ## 相關連結
 
 - <https://github.com/openai/codex>
-- [Securely Turbo‑Charge Your Software Delivery with Codex Coding Agent on Azure OpenAI | All things Azure](https://devblogs.microsoft.com/all-things-azure/securely-turbo%E2%80%91charge-your-software-delivery-with-the-codex-coding-agent-on-azure-openai/)
 - [Developing inside a Container](https://code.visualstudio.com/docs/devcontainers/containers)
 - [Development Containers](https://containers.dev/)
-
 
