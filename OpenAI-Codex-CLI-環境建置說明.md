@@ -179,7 +179,7 @@ cargo test
 cargo install --path cli
 ```
 
-## 使用 DotSlash 安裝 Codex CLI 版本
+## 透過 DotSlash 執行 Codex CLI
 
 這種安裝方式必須先有 [DotSlash](https://dotslash-cli.com/) 才能執行程式：
 
