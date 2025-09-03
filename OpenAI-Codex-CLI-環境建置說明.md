@@ -8,7 +8,7 @@
    codex --version
    ```
 
-   💡 目前最新版為 `0.27.0`
+   💡 目前最新版為 `0.28.0`
 
 2. 取得你的 OpenAI API Key
 
@@ -179,6 +179,24 @@ cargo test
 cargo install --path cli
 ```
 
+如果要更新到 Repo 的最新版，可以在 `git pull` 之後到 `codex-rs` 資料夾執行以下命令：
+
+```sh
+cargo install --path cli
+```
+
+你可以用以下命令列出已安裝的套件：
+
+```sh
+cargo install --list
+```
+
+你可以用以下命令移除已安裝的套件：
+
+```sh
+cargo uninstall codex-cli
+```
+
 ## 透過 DotSlash 執行 Codex CLI
 
 這種安裝方式必須先有 [DotSlash](https://dotslash-cli.com/) 才能執行程式：
@@ -194,4 +212,3 @@ curl -sSL "https://github.com/openai/codex/releases/download/$(curl -s "https://
 - <https://github.com/openai/codex>
 - [Developing inside a Container](https://code.visualstudio.com/docs/devcontainers/containers)
 - [Development Containers](https://containers.dev/)
-
