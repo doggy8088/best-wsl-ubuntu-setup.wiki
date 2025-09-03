@@ -1,4 +1,4 @@
-## 安裝與設定
+## 安裝與登入
 
 1. 安裝 Codex CLI
 
@@ -10,13 +10,19 @@
 
    💡 目前最新版為 `0.28.0`
 
-2. 取得你的 OpenAI API Key
+2. 登入你的 ChatGPT 訂閱帳號
+
+   第一次使用 Codex CLI 建議用登入的方式取得認證，這個過程會要求你登入 ChatGPT 或 OpenAI 帳號，該帳號需要有 Plus 或 Pro 訂閱資格才能使用。
 
    ```sh
    codex login
    ```
 
-   他會要求你登入 ChatGPT 或 OpenAI 帳號，只要登入成功就可以得到一把 API Key。
+   如果你沒有訂閱 ChatGPT 的話，也可以透過使用量計費，此時你就必須到 OpenAI API 平臺的 [Billing](https://platform.openai.com/settings/organization/billing/overview) 頁面先儲值 $5 美元，然後到 [API keys](http://platform.openai.com/api-keys) 建立一把金鑰，並設定 `OPENAI_API_KEY` 環境變數才能使用 Codex CLI 工具。
+
+   ```sh
+   export OPENAI_API_KEY="sk-proj-QIai7qYg...."
+   ```
 
 3. 測試 `codex` 是否可以正常運作
 
