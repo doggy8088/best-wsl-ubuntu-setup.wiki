@@ -30,6 +30,22 @@
    codex 'hi'
    ```
 
+4. 加入 Bash 自動完成設定
+
+   ```sh
+   cat <<'EOF' | tee -a ~/.bashrc
+   eval "$(codex completion bash)"
+   EOF
+   ```
+
+   > 設定完之後要重新登入 Linux
+
+   也可以直接執行該命令，就不用登出再進來 Linux 環境：
+
+   ```sh
+   eval "$(codex completion bash)"
+   ```
+
 ## Azure OpenAI 設定方式
 
 > 💡 記得要先有 `AZURE_OPENAI_API_KEY` 環境變數，底下命令也要記得把 `YOUR-RESOURCE-NAME` 換成你的資源名稱。
