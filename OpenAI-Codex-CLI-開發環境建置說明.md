@@ -8,7 +8,7 @@
    codex --version
    ```
 
-   💡 目前最新版為 `0.29.0`
+   💡 目前 [Codex CLI 最新版](https://github.com/openai/codex/releases/latest)為 `0.29.0`
 
 2. 登入你的 ChatGPT 訂閱帳號
 
